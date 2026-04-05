@@ -1,0 +1,16 @@
+[project]
+name = "banana-gemini"
+version = "0.1.0"
+description = "Minimal Gemini image generation CLI for OpenRouter-compatible endpoints"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+banana-gemini = "banana_gemini.cli:main"
+banana-gemini-edit = "banana_gemini.edit_cli:main"
+banana-gemini-batch = "banana_gemini.batch_cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
