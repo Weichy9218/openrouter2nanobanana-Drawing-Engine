@@ -1,0 +1,27 @@
+Create a publication-quality introduction figure for a NeurIPS paper in a wide horizontal layout.
+
+The figure should explain one idea clearly:
+future prediction has informative temporal structure; later checkpoints reveal richer evidence; the gap between earlier and later checkpoints becomes internal feedback; that internal feedback updates a persistent future prediction harness; the resolved outcome provides a lighter retrospective check; the updated harness then transfers to the next related question.
+
+Visual requirements:
+- white or near-paper-white background
+- crisp vector-like graphics
+- calm editorial style
+- thin readable strokes
+- restrained serif typography similar to Times New Roman
+- generous whitespace
+- no glossy UI look
+- no heavy shadows
+- no clutter
+
+Composition:
+- strong left-to-right flow
+- a temporal trajectory with changing evidence and uncertainty
+- a persistent harness that is updated in place
+- a carryover path into the next related question
+
+Palette:
+- deep navy for timelines, labels, and main structure
+- soft cyan and dusty blue for evidence-related shapes
+- muted steel blue for internal-feedback arrows
+- muted amber only for resolved outcomes and retrospective checks

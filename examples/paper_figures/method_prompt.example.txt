@@ -1,0 +1,29 @@
+Create a publication-quality NeurIPS method-summary figure as a clean three-panel horizontal scientific infographic.
+
+Core message:
+within one unresolved question, public information grows over time while the agent acts on retrieved evidence; differences across adjacent checkpoints create temporal internal feedback that updates a persistent future prediction harness before resolution; the resolved outcome provides a lighter retrospective check; the updated harness then carries over to a later related question that begins from a stronger early prediction state.
+
+Layout:
+- three panels separated by thin vertical dividers
+- the middle panel is the visual anchor
+- Panel 1 and Panel 3 use the same geometry for direct comparison
+- all timelines are horizontally aligned
+
+Visual style:
+- white background
+- crisp vector-like graphics
+- thin lines
+- restrained Times-style serif typography
+- generous whitespace
+- strong left-to-right readability
+- no cartoon style
+- no oversized decorative arrows
+- no heavy shadows
+
+Palette:
+- deep navy for timelines, labels, card outlines, and predictive trajectories
+- muted steel blue for internal-feedback arcs and the main update stream
+- pale cyan for public-information clouds
+- dusty blue for inner evidence packets
+- very light blue-gray for uncertainty ribbons
+- muted amber only for outcome markers and retrospective checks

@@ -8,6 +8,9 @@
 - `banana-gemini-batch`: 批量候选生成
 - `banana-gemini-edit`: 基于已有图片做二轮修改
 
+仓库只保留一组示例 prompt，位于 `examples/paper_figures/`。
+你本地的 `prompt.txt`、`method.txt`、`outputs/`、`drafts/` 等工作文件默认不会纳入 git。
+
 ## 环境
 
 默认从项目根目录的 `.env` 读取配置。
@@ -27,14 +30,16 @@
 ```bash
 cd /Users/weichy/code/banana-gemini
 uv sync
-uv run banana-gemini --prompt-file prompt.txt --image-only
+uv run banana-gemini \
+  --prompt-file examples/paper_figures/introduction_prompt.example.txt \
+  --image-only
 ```
 
 显式指定模型和图片参数：
 
 ```bash
 uv run banana-gemini \
-  --prompt-file prompt.txt \
+  --prompt-file examples/paper_figures/introduction_prompt.example.txt \
   --model google/gemini-3.1-flash-image-preview \
   --aspect-ratio 16:9 \
   --image-size 2K \
@@ -45,10 +50,20 @@ uv run banana-gemini \
 
 ```bash
 uv run banana-gemini-batch \
-  --prompt-file prompt.txt \
+  --prompt-file examples/paper_figures/introduction_prompt.example.txt \
   --count 4 \
   --model google/gemini-3.1-flash-image-preview \
   --aspect-ratio 16:9 \
+  --image-size 2K \
+  --image-only
+```
+
+生成 method 图时，可以直接换成：
+
+```bash
+uv run banana-gemini \
+  --prompt-file examples/paper_figures/method_prompt.example.txt \
+  --model google/gemini-3.1-flash-image-preview \
   --image-size 2K \
   --image-only
 ```
